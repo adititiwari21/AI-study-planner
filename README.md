@@ -18,6 +18,29 @@ Students often struggle to plan their study schedule effectively. This system he
 1. User enters subjects
 2. System calculates time distribution
 3. Generates daily study plan
+4. ## Sample Output
+
+Input:
+Subjects: AI, OS, CN  
+Hours per day: 6  
+Days: 3  
+
+Output:
+
+Day 1:
+AI: 2 hours  
+OS: 2 hours  
+CN: 2 hours  
+
+Day 2:
+AI: 2 hours  
+OS: 2 hours  
+CN: 2 hours  
+
+Day 3:
+AI: 2 hours  
+OS: 2 hours  
+CN: 2 hours  
 
 ## Conclusion
 This project helps students manage their time efficiently and stay organized.
